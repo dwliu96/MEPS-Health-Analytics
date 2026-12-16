@@ -1,0 +1,12 @@
+# Local input and respondent-level outputs
+/data/*.xlsx
+/data/*.csv
+DATA485_Professor_Feedback_Results/
+DATA485_Modeling5_Results/
+DATA485_Modeling5_Tuning_Results/
+DATA485_Single_Dimension_Results/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
