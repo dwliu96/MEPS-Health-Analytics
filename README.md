@@ -17,6 +17,24 @@ Completed at Bellevue College in Fall 2026, this project combines an individual 
 | [Capstone Final Report](reports/capstone_final_report.pdf) | Detailed team methodology, findings, model evaluation and supporting evidence. |
 | [R analysis scripts](scripts/) | Nine scripts documenting the analytical workflow and model development. |
 
+## Tableau visualization previews
+
+Selected original Tableau chart exports from the MKTG462 [final presentation](presentations/healthcare_spending_insights.pdf). These are static views, not a screenshot of the entire dashboard. Download the [packaged Tableau workbook](dashboard/healthcare_dashboard.twbx) to explore the complete interactive dashboard.
+
+### Expenditures by age and insurance coverage
+
+![Heatmap of average annual healthcare expenditures by age group and insurance coverage](visuals/age_and_insurance.jpg)
+
+### Regional expenditure comparisons
+
+![Average and median annual healthcare expenditures by region](visuals/regional_expenditures.jpg)
+
+### Hospital discharges and annual expenditures
+
+![Average total annual healthcare expenditures by hospital discharge count](visuals/hospital_discharges.jpg)
+
+All views describe unweighted 2022 MEPS respondent data. Higher spending among groups is an observed association, not a causal effect or evidence of hospital profitability. The seven-discharge group is particularly small (0.01% of respondents).
+
 ## Key findings
 
 | Metric | Result |
