@@ -19,7 +19,15 @@ Completed at Bellevue College in Fall 2026, this project combines an individual 
 
 ## Tableau visualization previews
 
-Selected original Tableau chart exports from the MKTG462 [final presentation](presentations/healthcare_spending_insights.pdf). These are static views, not a screenshot of the entire dashboard. Download the [packaged Tableau workbook](dashboard/healthcare_dashboard.twbx) to explore the complete interactive dashboard.
+The executive overview and selected chart exports showcase the individual MKTG462 Tableau project. Download the [packaged Tableau workbook](dashboard/healthcare_dashboard.twbx) to explore the interactive dashboard, or view the [final presentation](presentations/healthcare_spending_insights.pdf) for the business interpretation.
+
+### Executive dashboard overview
+
+![Healthcare Spending Insights executive dashboard showing expenditure KPIs, insurance comparisons, service utilization, and age-by-insurance heatmap](visuals/healthcare_dashboard_overview.png)
+
+The executive overview combines mean and median annual expenditures, ER visits, hospital discharges, service utilization, and spending comparisons by insurance and age. The screenshot is static; interactive analysis selections and filters are available in the Tableau workbook.
+
+### Selected chart exports
 
 ### Expenditures by age and insurance coverage
 
